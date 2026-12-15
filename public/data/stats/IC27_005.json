@@ -1,0 +1,476 @@
+{
+  "generatedAt": "2026-12-15T06:21:16.586Z",
+  "leaderId": "IC27_005",
+  "premier": {
+    "metaId": 22,
+    "metaName": "Icons 27",
+    "deckCount": 6,
+    "cards": {
+      "ASH_030": {
+        "deckCount": 6,
+        "winRate": 45.9,
+        "inclusionRate": 100
+      },
+      "SOR_172": {
+        "deckCount": 6,
+        "winRate": 45.9,
+        "inclusionRate": 100
+      },
+      "ASH_048": {
+        "deckCount": 6,
+        "winRate": 45.2,
+        "inclusionRate": 100
+      },
+      "LAW_191": {
+        "deckCount": 6,
+        "winRate": 52.9,
+        "inclusionRate": 100
+      },
+      "ASH_148": {
+        "deckCount": 5,
+        "winRate": 53,
+        "inclusionRate": 83.3
+      },
+      "LOF_140": {
+        "deckCount": 5,
+        "winRate": 33.3,
+        "inclusionRate": 83.3
+      },
+      "LAW_044": {
+        "deckCount": 5,
+        "winRate": 52.6,
+        "inclusionRate": 83.3
+      },
+      "LAW_133": {
+        "deckCount": 5,
+        "winRate": 53.8,
+        "inclusionRate": 83.3
+      },
+      "JTL_144": {
+        "deckCount": 5,
+        "winRate": 55.7,
+        "inclusionRate": 83.3
+      },
+      "ASH_053": {
+        "deckCount": 5,
+        "winRate": 52,
+        "inclusionRate": 83.3
+      },
+      "SEC_163": {
+        "deckCount": 6,
+        "winRate": 30.8,
+        "inclusionRate": 100
+      },
+      "JTL_043": {
+        "deckCount": 4,
+        "winRate": 55.9,
+        "inclusionRate": 66.7
+      },
+      "HMW_159": {
+        "deckCount": 5,
+        "winRate": 42,
+        "inclusionRate": 83.3
+      },
+      "ASH_183": {
+        "deckCount": 3,
+        "winRate": 23.5,
+        "inclusionRate": 50
+      },
+      "IC27_098": {
+        "deckCount": 3,
+        "winRate": 33.3,
+        "inclusionRate": 50
+      },
+      "HMW_177": {
+        "deckCount": 3,
+        "winRate": 50,
+        "inclusionRate": 50
+      },
+      "HMW_193": {
+        "deckCount": 3,
+        "winRate": 50,
+        "inclusionRate": 50
+      },
+      "SOR_166": {
+        "deckCount": 3,
+        "winRate": 30,
+        "inclusionRate": 50
+      },
+      "IC27_109": {
+        "deckCount": 4,
+        "winRate": 45.8,
+        "inclusionRate": 66.7
+      },
+      "JTL_181": {
+        "deckCount": 4,
+        "winRate": 35.3,
+        "inclusionRate": 66.7
+      },
+      "SEC_078": {
+        "deckCount": 3,
+        "winRate": 60.8,
+        "inclusionRate": 50
+      },
+      "IC27_102": {
+        "deckCount": 3,
+        "winRate": 32.5,
+        "inclusionRate": 50
+      },
+      "JTL_033": {
+        "deckCount": 3,
+        "winRate": 37.3,
+        "inclusionRate": 50
+      },
+      "IC27_026": {
+        "deckCount": 4,
+        "winRate": 44,
+        "inclusionRate": 66.7
+      },
+      "HMW_180": {
+        "deckCount": 3,
+        "winRate": 52.1,
+        "inclusionRate": 50
+      },
+      "JTL_143": {
+        "deckCount": 3,
+        "winRate": 41,
+        "inclusionRate": 50
+      },
+      "HMW_042": {
+        "deckCount": 4,
+        "winRate": 52.5,
+        "inclusionRate": 66.7
+      },
+      "LAW_208": {
+        "deckCount": 3,
+        "winRate": 54.8,
+        "inclusionRate": 50
+      },
+      "LOF_077": {
+        "deckCount": 3,
+        "winRate": 55.6,
+        "inclusionRate": 50
+      },
+      "SEC_038": {
+        "deckCount": 2,
+        "winRate": 58.3,
+        "inclusionRate": 33.3
+      },
+      "SEC_176": {
+        "deckCount": 2,
+        "winRate": 25,
+        "inclusionRate": 33.3
+      },
+      "ASH_078": {
+        "deckCount": 2,
+        "winRate": 35.7,
+        "inclusionRate": 33.3
+      },
+      "IC27_110": {
+        "deckCount": 3,
+        "winRate": 56.7,
+        "inclusionRate": 50
+      },
+      "LAW_173": {
+        "deckCount": 2,
+        "winRate": 29.6,
+        "inclusionRate": 33.3
+      },
+      "LOF_234": {
+        "deckCount": 2,
+        "winRate": 26.9,
+        "inclusionRate": 33.3
+      },
+      "HMW_190": {
+        "deckCount": 2,
+        "winRate": 22.6,
+        "inclusionRate": 33.3
+      },
+      "SOR_073": {
+        "deckCount": 2,
+        "winRate": 40,
+        "inclusionRate": 33.3
+      },
+      "LOF_057": {
+        "deckCount": 2,
+        "winRate": 63.3,
+        "inclusionRate": 33.3
+      },
+      "HMW_185": {
+        "deckCount": 2,
+        "winRate": 27.3,
+        "inclusionRate": 33.3
+      },
+      "HMW_100": {
+        "deckCount": 2,
+        "winRate": 58.3,
+        "inclusionRate": 33.3
+      },
+      "IC27_103": {
+        "deckCount": 2,
+        "winRate": 25,
+        "inclusionRate": 33.3
+      },
+      "SEC_180": {
+        "deckCount": 3,
+        "winRate": 54.2,
+        "inclusionRate": 50
+      },
+      "LOF_261": {
+        "deckCount": 2,
+        "winRate": 38.5,
+        "inclusionRate": 33.3
+      },
+      "LAW_174": {
+        "deckCount": 2,
+        "winRate": 50,
+        "inclusionRate": 33.3
+      },
+      "ASH_144": {
+        "deckCount": 1,
+        "winRate": 16.7,
+        "inclusionRate": 16.7
+      },
+      "HMW_186": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "HMW_176": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "IC27_058": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "HMW_103": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "HMW_039": {
+        "deckCount": 1,
+        "winRate": 40,
+        "inclusionRate": 16.7
+      },
+      "LOF_040": {
+        "deckCount": 1,
+        "winRate": 14.3,
+        "inclusionRate": 16.7
+      },
+      "HMW_045": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "IC27_099": {
+        "deckCount": 1,
+        "winRate": 14.3,
+        "inclusionRate": 16.7
+      },
+      "LOF_155": {
+        "deckCount": 1,
+        "winRate": 16.7,
+        "inclusionRate": 16.7
+      },
+      "HMW_174": {
+        "deckCount": 1,
+        "winRate": 16.7,
+        "inclusionRate": 16.7
+      },
+      "JTL_078": {
+        "deckCount": 2,
+        "winRate": 50,
+        "inclusionRate": 33.3
+      },
+      "SOR_128": {
+        "deckCount": 1,
+        "winRate": 16.7,
+        "inclusionRate": 16.7
+      },
+      "HMW_062": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "LOF_091": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "IC27_127": {
+        "deckCount": 1,
+        "winRate": 16.7,
+        "inclusionRate": 16.7
+      },
+      "SEC_160": {
+        "deckCount": 1,
+        "winRate": 16.7,
+        "inclusionRate": 16.7
+      },
+      "IC27_126": {
+        "deckCount": 1,
+        "winRate": 16.7,
+        "inclusionRate": 16.7
+      },
+      "LOF_233": {
+        "deckCount": 1,
+        "winRate": 14.3,
+        "inclusionRate": 16.7
+      },
+      "LOF_061": {
+        "deckCount": 1,
+        "winRate": 14.3,
+        "inclusionRate": 16.7
+      },
+      "LAW_172": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "HMW_182": {
+        "deckCount": 1,
+        "winRate": 16.7,
+        "inclusionRate": 16.7
+      },
+      "ASH_147": {
+        "deckCount": 2,
+        "winRate": 42.9,
+        "inclusionRate": 33.3
+      },
+      "SEC_028": {
+        "deckCount": 1,
+        "winRate": 14.3,
+        "inclusionRate": 16.7
+      },
+      "JTL_140": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "LAW_132": {
+        "deckCount": 2,
+        "winRate": 66.7,
+        "inclusionRate": 33.3
+      },
+      "LOF_238": {
+        "deckCount": 1,
+        "winRate": 57.1,
+        "inclusionRate": 16.7
+      },
+      "ASH_151": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "JTL_080": {
+        "deckCount": 2,
+        "winRate": 58.3,
+        "inclusionRate": 33.3
+      },
+      "LOF_139": {
+        "deckCount": 1,
+        "winRate": 57.1,
+        "inclusionRate": 16.7
+      },
+      "SEC_172": {
+        "deckCount": 1,
+        "winRate": 16.7,
+        "inclusionRate": 16.7
+      },
+      "SOR_170": {
+        "deckCount": 1,
+        "winRate": 57.1,
+        "inclusionRate": 16.7
+      },
+      "SEC_171": {
+        "deckCount": 1,
+        "winRate": 40,
+        "inclusionRate": 16.7
+      },
+      "HMW_188": {
+        "deckCount": 1,
+        "winRate": 16.7,
+        "inclusionRate": 16.7
+      },
+      "ASH_098": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "HMW_183": {
+        "deckCount": 1,
+        "winRate": 14.3,
+        "inclusionRate": 16.7
+      },
+      "HMW_071": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "LOF_160": {
+        "deckCount": 1,
+        "winRate": 16.7,
+        "inclusionRate": 16.7
+      },
+      "LOF_231": {
+        "deckCount": 1,
+        "winRate": 14.3,
+        "inclusionRate": 16.7
+      },
+      "IC27_106": {
+        "deckCount": 1,
+        "winRate": 57.1,
+        "inclusionRate": 16.7
+      },
+      "LAW_121": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "SEC_077": {
+        "deckCount": 1,
+        "winRate": 33.3,
+        "inclusionRate": 16.7
+      },
+      "LOF_070": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "LOF_177": {
+        "deckCount": 1,
+        "winRate": 33.3,
+        "inclusionRate": 16.7
+      },
+      "HMW_147": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "SEC_075": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "JTL_041": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "ASH_247": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      },
+      "IC27_144": {
+        "deckCount": 1,
+        "winRate": 50,
+        "inclusionRate": 16.7
+      }
+    }
+  }
+}
